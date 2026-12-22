@@ -1,0 +1,599 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{parskip,url,needspace,tabularx,booktabs,fancyhdr}
+\usepackage[most]{tcolorbox}
+\newtcolorbox{note}[1]{colback=black!4,colframe=black!55,boxrule=0.5pt,arc=1pt,title={#1},fonttitle=\bfseries,before skip=12pt,after skip=12pt,before upper={\parskip=5pt}}
+\usepackage{titlesec}
+\titleformat{\paragraph}[runin]{\normalfont\bfseries}{}{0pt}{}
+\usepackage[hidelinks]{hyperref}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\scshape The Mantle}
+\fancyhead[R]{\small Flyxion}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{14pt}
+\newcommand{\open}[1]{\paragraph{Open: #1.}}
+\title{The Mantle: Outline and Scene Treatment}
+\author{Flyxion}
+\date{December 2026}
+\newtcolorbox{scenebox}{enhanced,breakable,blanker,borderline west={1.5pt}{0pt}{black!40},
+  left=12pt,top=2pt,bottom=2pt,before skip=10pt,after skip=14pt,
+  before upper={\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}\widowpenalty=10000\clubpenalty=10000\raggedright}}
+\newcommand{\slug}[1]{\par\addvspace{9pt}{\sffamily\bfseries\small #1\par}\nopagebreak}
+\newcommand{\cue}[2]{\par{\leftskip=9.5em\noindent\llap{\makebox[9.5em][l]{\scshape\MakeLowercase{#1}}}#2\par}}
+\newcommand{\direction}[1]{\textit{(#1)}\enspace}
+\newenvironment{scene}{\needspace{8\baselineskip}\subsection{Screenplay}\begin{scenebox}}{\end{scenebox}}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\section*{Preface}
+
+\textit{The Mantle} is a screenplay in development about
+the distance between what happens, what people believe
+has happened, and what subsequent generations inherit
+as an authoritative account. Through a succession of
+biblical episodes, it examines how suffering acquires
+an explanation, how objects become evidence, and how
+communities assign identities and responsibilities
+under conditions of incomplete knowledge.
+
+The opening draws upon the Babylonian tooth-worm
+incantation, whose account of creation becomes part
+of a treatment for toothache. From there, the film
+moves through stories of provision, accusation,
+recognition and succession, arriving at a reimagined
+arrest and Passion narrative. A garment can be
+recognized correctly while the fate of its wearer
+is misunderstood. A fragment can establish proximity
+without disclosing intention. A mantle can pass to
+another person while its former bearer remains alive.
+
+The proposed events are dramatic inventions rather
+than claims to have recovered a hidden history.
+Scriptural references and accompanying notes identify
+the sources, distinguish their accounts, and make
+the adaptation's departures explicit. The film asks
+viewers to consider how an interpretation becomes
+persuasive, including when its own images invite
+conclusions beyond what they establish.
+
+This document provides a foundation for further
+development. It combines an outline, scene treatments,
+selected screenplay passages and unresolved
+alternatives. Its purpose is to preserve the work's
+dramatic structure and central questions while leaving
+room for revision and collaboration. At its centre
+is the vulnerability of people whose circumstances
+are obscured by the stories told about them, and
+the consequences for those whose lives disappear
+from the accepted account.
+
+\clearpage
+{\setlength{\parskip}{0pt}\small\tableofcontents}
+\clearpage
+
+\section{Movement Through Time}
+The opening sets the evidential discipline for what follows. An occurrence, an explanation of it, and a later authoritative account must remain distinguishable, and the film can show the distinctions disappearing as events are retold, especially when theological interpretation supplies motives and knowledge unavailable to ordinary witnesses. Chronological order matters because the habits of explanation established first shape what an audience will later accept.
+
+The episodes proceed chronologically and are self-contained, separated by hard ellipses, with no narrator and no dates on screen. Each cut carries one physical thing across the gap (a vessel, food, a cloth, a pair of hands) without implying that it is the same object. Only two accounts are told inside scenes: creation, spoken by the healer, and the sower, spoken by the teacher. Everything else is played as present action, so that the accounts characters give of it can be measured against what the audience saw. The one departure from this order comes at the end, where the preparations for the arrest are withheld until after the empty tomb and then change what the arrest was.
+
+\section{Open Decisions}
+Staging that goes beyond the sources is proposed. Points marked \textbf{Open} await a decision, and their alternatives are kept apart.
+
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Episode & Still to be decided\\
+\midrule
+The worm and the healer & Whether the treatment appears to work\\
+The Mantle of Elijah & How close the audience stands when the water is struck\\
+Children and gifts & Whether a present-day song is heard\\
+The sower & Whether the teacher's face is seen\\
+The night before & Whether Judas knows whom he is greeting\\
+Burial and tomb & Who, if anyone, empties the tomb\\
+Naim's daughter & What the teacher tells her\\
+\bottomrule
+\end{tabularx}
+
+\section{Creation and the Worm}
+The opening draws its structure from the Babylonian tooth-worm incantation \cite{etana,soas}. Anu makes the heavens, the heavens make the earth, the earth makes the rivers, the rivers make the canals, the canals make the mud, and the mud makes the worm. The relentless handing on brings a cosmic beginning down to one living creature whose need becomes the subject of the drama.
+
+The succession recalls the ordered creation of Genesis 1, and the divine audience recalls Job 1:6--12 and 2:1--7, where a being appears before God in proceedings that will affect an unsuspecting man. The motives are not identical. The worm, who is female, comes weeping and asks what she has been given to eat.
+
+Fruit is offered. Genesis 1:29--30 assigns plant food to humans and animals, including creeping things. Job 38:39--41 and 39:27--30 give a contrasting account of provision through hunting, prey and blood. The worm's petition brings the two into one dramatic situation: creation has produced a creature whose appetite threatens another body.
+
+\begin{note}{The Incantation}
+The Babylonian text is both a story and a remedy. Its account of creation leads to the worm, and the worm's story leads to the peg, the curse and the preparation applied to the tooth.\footnote{Translation at \cite{etana}.} To know where an affliction came from was part of knowing how to act against it. The line ordering the peg is addressed to a woman or other feminine subject.\footnote{The Akkadian can be heard in the reading at \cite{soas}.}
+\end{note}
+
+\section{The Worm and the Healer}
+A BRICKMAKER has not slept for three nights and has an order drying in the yard that he cannot turn. His DAUGHTER, about nine, has walked him to the HEALER's room. The healer, an older woman, feels along his jaw before touching the mouth, finds the swelling, and asks the girl when he last ate. She grinds malt into small beer, adds oil, and warms the cup between her palms. She explains each thing before she does it, because a patient who flinches can be hurt.
+
+\paragraph{The fig and the petition.} The worm presses her mouth against a split fig and remains there. The shot does not show whether she feeds, cannot feed, or refuses to feed. She may be rejecting adequate provision in favour of harming another creature, or she may have been made with needs that the fruit cannot satisfy. No narration, music, expression or gesture settles the matter. The sound joins hunger to pain without establishing that the worm caused it. It also leaves open whether the preceding images were an imagined world, a visualization of the incantation, or something the audience was invited to accept as witnessed. The worm's request to dwell between tooth and gum follows as a voice over the patient's face. The viewer hears what she wants while looking at the person who would suffer if she obtained it. The patient therefore appears before the petition is complete.
+
+\paragraph{The disclosure.} What first appeared to be access to the origins of existence is now an account spoken during a treatment. It supplies an agent for the affliction, an adversary for the practitioner, and a purpose for the procedure. The peg and the curse against the worm come from the incantation. The smoke is an invention of the screenplay.
+
+\paragraph{What happens.} The tooth is split and rotten to the root. There is no worm in it. The healer believes there is, and her skill is real: she knows where to press, when to wait and how much a frightened man can bear.
+
+\paragraph{What each perceives.} The brickmaker feels heat, smoke, pressure and a blow. The daughter sees her father's hands grip the bench and then loosen. The healer watches the colour of the gum, his breathing and the set of his shoulders.
+
+\paragraph{The procedure.} The incantation is recited three times over the cup \cite{etana}. The first recitation is heard over the creation images, the second brings in the sounds of the room, and the third is played on the patient's face. The healer blows smoke, sets a small peg against the tooth and strikes once at the line that calls for it \cite{soas}. She applies the mixture, then holds his head until the shaking stops.
+
+\paragraph{What circulates.} The daughter tells her mother that the healer hit the worm. By evening a neighbour has heard that the worm was seen.
+
+\paragraph{What the audience sees.} The fig, the wet sound across the cut and the petition over the patient's face come before the room is fully revealed. The audience never sees a worm inside the man.
+
+\open{outcome} (A) He sleeps, and the neighbour sends her son to the healer. (B) The pain returns at night, and the healer, visibly troubled, says the worm has gone deeper and prepares to pull the tooth. (C) He says it is better while still holding his jaw, and the daughter cannot tell whether he means it. C keeps relief, explanation and cause furthest apart.
+
+\needspace{8\baselineskip}
+\subsection{Screenplay}
+\begin{scenebox}
+\slug{BLACK.}
+A WOMAN'S VOICE, low and even.
+
+\cue{VOICE (V.O.)}{After Anum had made the heavens,}
+
+\slug{EXT. SKY - NO TIME}
+Light opens over nothing. Beneath it, ground.
+
+\cue{VOICE (V.O.)}{the heavens made the earth, the earth made the rivers,}
+
+Water cuts the ground. It runs off into straight ditches.
+
+\cue{VOICE (V.O.)}{the rivers made the ditches, the ditches made the mud,}
+
+The mud settles. Something in it turns over.
+
+\cue{VOICE (V.O.)}{and the mud made the worm.}
+
+The WORM lifts herself. She is wet. She weeps.
+
+\cue{WORM}{What have you given me to eat? What have you given me to suck?}
+
+A split fig is set before her. An apricot.
+
+The WORM rests her mouth against the split fig. She stays there. We cannot tell if she is feeding.
+
+A small, wet SOUND.
+
+\slug{INT. HEALER'S ROOM - DAY}
+The wet sound continues across the cut.
+
+A BRICKMAKER sucks at a tooth, winces, and stops. Three nights without sleep are in his eyes.
+
+\cue{WORM (V.O.)}{Lift me up. Let me live between the tooth and the jaw.}
+
+Fingers press along his cheek. He jerks away. The fingers wait.
+
+\cue{HEALER}{I'll touch the other side first.}
+
+She does. He lets her.
+
+His DAUGHTER watches from the doorway, holding his sandals.
+
+The HEALER drops a lump of malt into a cup of thin beer. Oil. She turns the cup between her palms and speaks into it.
+
+\cue{HEALER}{After Anum had made the heavens\ldots}
+
+The man closes his eyes. The girl moves her lips, trying to follow.
+
+\cue{HEALER}{\ldots the mud made the worm.}
+
+She begins a third time, close to his face. She draws on a reed and blows smoke across his open mouth. She sets a small wooden peg against the tooth and lifts a stone.
+
+\cue{HEALER}{\direction{to the man}Look at your daughter.}
+
+He looks. The stone falls.
+
+The girl sees her father's hands clamp the bench. The HEALER packs the malt and oil against the gum and takes his head in both arms. The shaking goes on. Then it stops. One hand opens, and then the other.
+
+\slug{CUT TO BLACK.}
+\end{scenebox}
+
+\section{Cain and Abel}
+A dry season. The brothers prepare their offerings on a slope above the only spring, joking and arguing about whose will be accepted, and the family needs to know which of them will have the watered ground. Abel brings a lamb. Cain brings what he has grown, because he cannot bring himself to slaughter an animal. Birds, drawn by the smell of cooking meat, drop to Abel's offering, and the family takes this as God's choice \cite{genesis}. The behaviour of the birds is what they see; the theological conclusion belongs to their interpretation.
+
+\paragraph{The death.} The teasing turns into a quarrel. Abel, the more aggressive brother, lunges at Cain, slips, trips and strikes his head on the stone altar. No one else is there. Cain understands that he will be blamed and cries out. He sees someone coming and flees for his life. The audience sees the whole fall.
+
+\paragraph{What circulates.} The person approaching sees a body, an altar and a man running. Cain killed his brother because God preferred him. His cry is remembered as rage and his flight as proof. The surviving narrative asserts murder without giving an independent reader the grounds on which that was established \cite{genesis}.
+
+\begin{scene}
+\slug{EXT. SLOPE ABOVE THE SPRING - DAY}
+Cracked ground. Below, the only green for miles.
+
+CAIN sets down a basket of grain and figs. ABEL has a lamb across his shoulders.
+
+\cue{ABEL}{You brought Him salad.}
+
+\cue{CAIN}{I brought what took a year.}
+
+\cue{ABEL}{This took a year. It has a face. You want to hold it for me?}
+
+Cain looks at the lamb. He looks away.
+
+\cue{CAIN}{Just do it.}
+
+\slug{LATER}
+Two altars. Smoke. BIRDS drop out of the white sky onto the meat and fight over it. Cain's basket sits untouched.
+
+Abel laughs until he has to hold his knees.
+
+\cue{ABEL}{The water's mine. Say it.}
+
+\cue{CAIN}{They're birds.}
+
+\cue{ABEL}{Say it.}
+
+He lunges. His heel finds the loose edge of a flat rock. His feet go. His head meets the corner of the altar.
+
+The birds lift. Then they settle again.
+
+\cue{CAIN}{Get up.}
+
+He kneels. He lifts Abel's head and sees his own hands.
+
+\cue{CAIN}{Get up. You can have it. Get up.}
+
+A sound that is not a word comes out of him.
+
+Far down the slope, SOMEONE is climbing. A hand shades their eyes.
+
+Cain looks at the body, the altar, his hands. He runs.
+\end{scene}
+
+\section{The Ark}
+The opening question of provision becomes one of preservation: what must an enclosure contain for its occupants to survive and resume life afterward?
+
+The rain has not begun, and there are more things to load than places to put them. NOAH's daughter-in-law is responsible for the jars. She needs there to be something to plant afterward, so she quietly empties two jars of feed and fills them with seed \cite{genesis}. Weeks later the rations run short. A younger son, seen near the store at night, is accused of taking food and is made to sleep among the animals. Noah, against the family's wish to have the matter finished, has every jar unsealed and counted. The seed is found. The woman says what she did. The son is cleared, though his brother still will not sit beside him.
+
+Privately nothing was stolen. The audience sees her fill the jars but does not hear her purpose until the count. This episode establishes that an inference can be checked and overturned when someone with authority accepts the delay.
+
+\begin{scene}
+\slug{INT. THE ARK - STORE DECK - NIGHT}
+Rows of sealed jars. Animals shift in the dark below.
+
+NOAH breaks a seal, tips the jar, counts with a notched stick. His family stands behind him. The YOUNGER SON waits apart, straw on his clothes.
+
+\cue{ELDER SON}{Father, we know who was here.}
+
+\cue{NOAH}{You know who you saw.}
+
+He breaks the next seal. Grain. The next. He tips it and something small and hard rattles out. Seed.
+
+He looks along the row and breaks one more. Seed.
+
+\cue{DAUGHTER-IN-LAW}{I did that. Before the rain.}
+
+\cue{NOAH}{Why?}
+
+\cue{DAUGHTER-IN-LAW}{What did you mean us to eat when we get out?}
+
+No one answers. The younger son picks straw from his sleeve. His brother moves along the bench, away.
+\end{scene}
+
+\section{Joseph's Garment}
+This is the most direct antecedent for the film's central device. The garment is genuine and the story told with it is false.
+
+Midday in an Egyptian house, the other servants out. Joseph has accounts to finish and a reason not to be alone with his master's wife. She takes hold of his garment. He needs to leave, so he slides out of it and runs. She now needs an explanation for why she is holding a man's clothing, and gives it first to the household and then to her husband \cite{joseph}.
+
+\paragraph{Perception and account.} The audience sees the whole encounter in one unbroken view. The servants see a foreigner running half dressed and hear their mistress. The husband sees the garment, the faces of his household and his wife, whom he has known far longer than Joseph. He must answer her before them. An old servant notices that the cloth is not torn, begins to say so, meets the husband's eye and stops. What he has noticed is narrow. Untorn cloth establishes neither Joseph's innocence nor that no assault took place; the audience's grounds for judging are what it saw. Joseph is taken away. The household remembers that the garment proved it.
+
+\begin{note}{The Bloodied Robe}
+Joseph's clothing declares him dead before it is ever used to accuse him. His brothers dip his robe in the blood of a goat and ask their father whether he knows it. Jacob does. He then supplies for himself the explanation that a wild animal has killed his son.\footnote{Genesis 37:31--33.} The brothers provide the object and leave the fatal conclusion to the man who will grieve over it. He is right about whose robe it is and wrong about what happened to its wearer, who is alive and on his way to Egypt.
+\end{note}
+
+\begin{note}{Seal, Cord and Staff}
+Between the bloodied robe and the abandoned garment, Genesis sets a case in which objects overturn a judgment. Condemned to burn, Tamar sends Judah his own seal, cord and staff, and he acknowledges that they are his and that she is more in the right than he.\footnote{Genesis 38:25--26.} The things carry weight because their history is known to the one they implicate and he is willing to admit it.
+\end{note}
+
+\begin{scene}
+\slug{INT. EGYPTIAN HOUSE - STUDY - MIDDAY}
+No sound of servants anywhere. JOSEPH bends over a tally.
+
+POTIPHAR'S WIFE stands in the only doorway.
+
+\cue{WIFE}{They have all gone out.}
+
+\cue{JOSEPH}{Then I'll finish this when they're back.}
+
+He moves to pass her. She takes his garment in both fists.
+
+\cue{WIFE}{Stay.}
+
+He could pry her fingers open. He does not touch them. He drops his shoulders, slides out of the cloth and is gone.
+
+She stands holding it. She hears a water jar set down in the yard. Voices returning.
+
+She looks at what is in her hands for a long moment. Then she screams.
+
+\slug{INT. EGYPTIAN HOUSE - HALL - EVENING}
+POTIPHAR holds the garment. Household along the walls. An OLD SERVANT takes a fold of it between finger and thumb.
+
+\cue{OLD SERVANT}{Master, it isn't torn\ldots}
+
+Potiphar looks at him. The servant lets go.
+\end{scene}
+
+\section{Manna and Quail}
+Hunger, provision and the conditions attached to survival return in the wilderness, where Qur'an 2:57 \cite{quran} also names the manna and the quail, \textit{salw\=a}.
+
+A woman in the wilderness camp has a feverish child who cannot keep food down. She gathers more than the measure and hides the surplus against the next morning \cite{exodus}. By dawn it stinks and crawls with worms, as Exodus 16:20 says of food kept overnight. Her neighbour smells it and calls her greedy and faithless. She did break the instruction, and the charge is accurate about the act while wrong about the reason. That evening the quail come, and the neighbour, without retracting anything, leaves one by the tent flap for the child.
+
+The worm of the opening returns here as something anyone can see. Whether these worms are punishment or spoilage is left to the people looking.
+
+\begin{note}{Food That Will Not Keep}
+The manna comes with a measure and a time limit. What is kept overnight breeds worms and stinks, yet what is kept for the Sabbath does not.\footnote{Exodus 16:19--20 and 16:23--24.} The same substance spoils or lasts according to an instruction, which invites anyone who finds worms to read them as a verdict on whoever stored it.
+\end{note}
+
+\section{David and Saul's Robe}
+A fragment can establish contact or proximity while still requiring an account of what happened during the contact.
+
+A cave at En Gedi. David is tired of being hunted and needs Saul to stop. His men tell him God has delivered the king into his hand. He cuts the corner of Saul's robe instead, waits until Saul has walked some distance, and holds the piece up \cite{samuel}. Saul looks at his own hem, weeps and calls off the pursuit. One of his officers says that a corner can be cut from a robe while it lies folded. Saul answers that it has not been off his back. The fragment persuades because its recipient holds the one fact that completes it. That fact places David close enough to cut the robe. It does not by itself establish everything David says about why he did no more.
+
+\begin{note}{The Severed Corner}
+David is troubled almost as soon as he has cut the robe, before Saul knows anything has happened.\footnote{1 Samuel 24:5.} The piece of cloth is evidence of restraint and also of an injury to the king.
+\end{note}
+
+\section{The Mantle of Elijah}
+Clothing now signifies succession and acknowledged authority. The question is what passes with a recognizable object (possession, office, technique, reputation or identity) and how observers authenticate the transfer.
+
+Elisha stands on the far bank of the Jordan with Elijah gone and the river between him and everyone else. He needs to cross. He picks up the mantle and strikes the water \cite{kings}. The prophets on the other side know the cloak before they can make out the face, and they bow. They then insist that Elijah may have been set down on some mountain or in some valley, and send fifty men for three days over Elisha's objection. They find nothing. They have accepted the successor without being satisfied about the body.
+
+\open{the crossing} (A) The audience sees the water part from beside Elisha. (B) The audience watches from among the prophets, too far to see what the water does. B suits the film's method; A is a definite claim about its world.
+
+\begin{note}{The First Casting of the Mantle}
+The cloak passes over Elisha once while both men are on the road of the living. Elijah finds him ploughing and throws his mantle on him.\footnote{1 Kings 19:19.} Only later does Elisha take up the mantle that has fallen from Elijah.\footnote{2 Kings 2:13--14.} A garment can mark a relationship before it marks a succession.
+\end{note}
+
+\section{Children and Gifts}
+Christmas songs about the infant Christ give living children models of conduct, including quietness and gentleness. The exemplary child teaches children how to behave, while the adults around him model how children should be received. The visitors and their gifts in Matthew 2:1--12 offer a symbolic prototype for honouring a child before any accomplishment or capacity for repayment, a recognition that birthday presents can carry into ordinary childhood. No historical descent of one custom from the other is claimed.
+
+A house in Bethlehem at night, a child who will not settle and a mother who needs him to sleep. Strangers arrive with an identification made elsewhere: a sign in the sky and a king's directions \cite{matthew}. She lets them in because they are many and courteous and she is afraid to refuse. They kneel to a crying infant and leave gifts. By morning her neighbours speak to the child differently. The gifts honour him before he has done anything.
+
+\open{the songs} Christmas songs belong to later centuries. (A) They stay out of the film. (B) A brief present-day frame shows a parent hushing a child with a song about a child who never cried, directly after the audience has heard him cry.
+
+\section{The Sower}
+The parable has parallels in Matthew 13:3--23 and Luke 8:5--15, and the text explains it as the reception of the word. The film's emphasis falls on dependence upon surroundings, against reading every outcome as a revelation of intrinsic character.
+
+A lakeshore. A WOMAN with a strip of stony ground needs to decide whether it is worth sowing again. The teacher tells of seed on the path, on rock, among thorns and in good soil \cite{mark}. No separate images illustrate it; the camera stays on the listeners. A man hears a judgment on his brother. A disciple hears that some people cannot be helped. The woman goes home and begins carrying stones off the strip. Her action answers the disciple without anyone arguing with him.
+
+\open{the teacher's face} (A) It is seen clearly here, so that some viewers recognize the shaved fugitive at once and watch the rest with suspicion and dramatic irony. (B) The teacher is heard but seen only from behind or past the listeners' heads, and the recognition waits for the flashback.
+
+\section{The Social World of Accusation}
+Scapegoating operates as a general condition and not as a single exceptional injustice. People attribute conduct to character while failing to understand circumstance. Protest becomes evidence of aggression, explanation evidence of evasion, and silence evidence of concealment, until no available behaviour will be recognized as innocent. As in \textit{Hard to Be a God} \cite{strugatsky}, a person can live among people whose collective judgments cannot register the contingencies of individual lives, where greater knowledge, restraint or an attempt to help only increases suspicion. This is the social foundation of the Christ narrative.
+
+\section{The Night Before}
+The officers do not know what the teacher looks like. They will know him by whom his follower greets. The disciples all wear the same plain sheets, the dress of men working in the gardens, so that any of them can slip away as a gardener. The teacher shaves his beard and cuts his hair. One disciple, NAIM, keeps his beard. He has offered to die in the teacher's place, and he puts on the teacher's seamless robe. He has a young daughter and has not told her. The film withholds these preparations until after the empty tomb; they are set out here in the order in which they happen.
+
+\open{Judas} (A) Judas has been asked to greet Naim and knows what he is doing. (B) He has been told nothing and greets the bearded man in the teacher's robe in the dark.
+
+\begin{note}{Beards and Garments}
+Hanun seizes David's envoys, shaves off half of each man's beard and cuts their garments short. David tells them to stay at Jericho until their beards have grown.\footnote{2 Samuel 10:4--5.} The episode concerns humiliation and not disguise, but it shows how much of a man's public standing rests on his face and his clothing.
+\end{note}
+
+\section{The Escape and the Arrest}
+Judas kisses Naim. The soldiers close on him, and he neither speaks nor resists. An officer seizes a clean-shaven man nearby by his sheet. The man twists out of it and runs naked into the trees, as a lizard leaves its tail, as Joseph left his garment and as the young man does in Mark 14:51--52 \cite{mark}. The audience at first takes him for an unnamed follower. The officer is left holding the sheet.
+
+\begin{note}{The Young Man in the Linen Cloth}
+Only Mark reports the young man who leaves his covering behind, and gives him no name.\footnote{Mark 14:51--52.} The Greek word for the cloth, \textit{sind\=on}, is used again for the linen in which the body is wrapped.\footnote{Mark 15:46.} The repetition ties flight to burial without saying what connects them.
+\end{note}
+
+\begin{note}{Who Identifies the Prisoner}
+In John there is no identifying kiss. Jesus asks the arresting party whom they seek, says that he is the one and asks them to let the others go.\footnote{John 18:4--8.} The greeting comes from the other three Gospels,\footnote{Matthew 26:48--49; Mark 14:44--45; Luke 22:47--48.} while the seamless tunic and the gardener come from John. The screenplay draws on both.
+\end{note}
+
+\begin{scene}
+\slug{EXT. GARDEN - NIGHT}
+Torches between the trees. MEN IN PLAIN SHEETS everywhere, sleeping, sitting up, standing.
+
+An OFFICER holds JUDAS by the elbow.
+
+\cue{OFFICER}{They're all the same. Which?}
+
+Judas walks forward. We stay behind his head. A bearded man in a seamless robe waits, hands open. Judas kisses him. We do not see Judas's face.
+
+Soldiers close. The bearded man does not speak.
+
+A few paces off, a CLEAN-SHAVEN MAN starts to rise. The officer catches his sheet.
+
+\cue{OFFICER}{You. Stand still.}
+
+The man does not stand still. He turns once inside the cloth and runs, white between the trunks, then not white, then nothing.
+
+\cue{SOLDIER}{Do we go after him?}
+
+\cue{OFFICER}{After who? We have the man.}
+
+He looks down. He is still holding the sheet.
+\end{scene}
+
+\section{Custody, Judgment and Execution}
+At the priest's house a member of the council asks whether anyone present knew the prisoner's face before the greeting, and calls for a second witness. The only people who could answer are shaved and dressed as gardeners. One of them, at the courtyard fire, is challenged for his accent and denies knowing the man \cite{mark}. Naim's silence is read as dignity by some and guilt by others. At the governor's house he arrives under the teacher's name, and no one asks how the two were joined. A clerk notes that the description does not fit, is told that the festival will not wait, and writes what he is given. At the execution ground the soldiers divide his other clothes among themselves and cast lots for the seamless tunic itself \cite{john}. They have the garment that identified him. The officer keeps the empty sheet and does not mention the man who left it.
+
+\begin{note}{Accounts of a Substitution}
+The idea that someone else died in his place is old. Irenaeus reports a teaching of Basilides in which Simon of Cyrene is crucified, mistaken for Jesus.\footnote{Irenaeus, \textit{Against Heresies} 1.24.4 \cite{irenaeus}.} The Qur'an states that Jesus was neither killed nor crucified, though it was made to appear so to them.\footnote{Qur'an 4:157 \cite{quran}.} Naim and his consent belong to the screenplay and to neither source.
+
+The seamless tunic and the casting of lots come from John, who connects them with a psalm.\footnote{John 19:23--24, citing Psalm 22:18.}
+\end{note}
+
+\begin{note}{Witnesses Who Do Not Agree}
+Mark's trial is already in difficulty over its evidence. Twice it reports that the testimony against Jesus did not agree.\footnote{Mark 14:55--59.} The council member who calls for a second witness carries that difficulty over from what the prisoner said to who he is.
+\end{note}
+
+\begin{scene}
+\slug{INT. PRIEST'S HOUSE - NIGHT}
+Lamps. Old men pulled from bed. NAIM stands in the seamless robe, wrists tied.
+
+\cue{PRIEST}{Are you the one they call the teacher?}
+
+Naim looks at him. Says nothing.
+
+\cue{COUNCIL MEMBER}{Did anyone here know this face before tonight?}
+
+\cue{OFFICER}{His own man kissed him.}
+
+\cue{COUNCIL MEMBER}{That is one. Bring me another.}
+
+The priest looks around the room. Guards look at the floor.
+
+\cue{PRIEST}{Where are the others?}
+
+\cue{OFFICER}{Gardening, for all I can tell.}
+
+\slug{EXT. PRIEST'S COURTYARD - NIGHT}
+A fire. A SHAVED MAN in a plain sheet warms his hands. A SERVANT GIRL studies him.
+
+\cue{SERVANT GIRL}{You're one of them. You talk like them.}
+
+\cue{SHAVED MAN}{I cut the hedges.}
+
+\cue{SERVANT GIRL}{You could go in and say if it's him.}
+
+The man looks up at the lit window. He knows the answer to that. A long time.
+
+\cue{SHAVED MAN}{I don't know him.}
+
+A rooster. He does not move his hands from the fire.
+
+\slug{INT. GOVERNOR'S HALL - MORNING}
+A CLERK with a tablet. A crowd noise through the shutters.
+
+\cue{CLERK}{The report says a man of thirty. This one is going grey.}
+
+\cue{PRIEST}{He has had a long night.}
+
+\cue{GOVERNOR}{\direction{to Naim}Is that your name, what they have written?}
+
+Naim considers the question.
+
+\cue{NAIM}{You have written it.}
+
+\cue{CLERK}{Excellency, if the age is wrong\ldots}
+
+\cue{GOVERNOR}{Is the festival wrong? Can it wait?}
+
+The clerk looks at the grey in the beard. He presses the stylus into the wax and writes the teacher's name.
+
+\slug{EXT. EXECUTION GROUND - DAY}
+We stay low. SOLDIERS squat in the dust with a heap of clothing. Above them, out of frame, a man breathing.
+
+\cue{FIRST SOLDIER}{Don't tear that one. No seam, look.}
+
+They cast lots. The OFFICER stands apart with a plain sheet over his arm.
+
+\cue{SECOND SOLDIER}{Where'd you get that?}
+
+The officer looks at the sheet, then up at the man, for longer than he has to.
+
+\cue{OFFICER}{It's nobody's.}
+\end{scene}
+
+\section{Burial and Tomb}
+A wealthy sympathizer who has only heard the teacher from a distance claims the body under the teacher's name. The face is swollen. A woman who washes it pauses over the hands, says nothing, and finishes. The stone is closed before dark. When the women return, the tomb is empty and a sheet lies neatly folded. A man is working nearby, naked, clean-shaven and cropped. They take him for a gardener. He tries to explain, but they are terrified and run, hardly looking at him, and they tell no one \cite{women}.
+
+\open{the empty tomb} (A) Naim's wife and her brothers remove the body, bury him under his own name in secret and, fearing what would follow, do not tell his daughter. (B) The teacher moves it himself. (C) The film gives no account.
+
+\paragraph{What circulates.} The teacher was crucified and the tomb was found empty. If the women told no one, someone must later decide how their story came to be known. Those who afterward recognize the living man have every reason for what they conclude. Naim's daughter has only the fact that her father did not come home, and the story in the street that he ran away.
+
+Across the episodes clothing has supported an accusation, attested proximity, signified succession, and stayed in the hands of those who failed to hold its wearer. In the robe it is passed to another man while its owner lives, and he takes the fate that goes with it. The folded sheet can echo the escape without proving any mechanism of disappearance \cite{john}.
+
+\begin{note}{The Gardener}
+In John, Mary Magdalene sees Jesus at the tomb, takes him for the gardener and recognizes him when he says her name.\footnote{John 20:14--16.} In the earliest ending of Mark, the women flee and say nothing to anyone.\footnote{Mark 16:8.} The screenplay joins the mistake from the one to the flight from the other, so that the name is spoken and not heard.
+\end{note}
+
+\begin{scene}
+\slug{EXT. TOMB - FIRST LIGHT}
+Three WOMEN with jars. The stone is aside. Inside, a sheet folded square.
+
+Behind them a MAN straightens from digging. Naked, shaved, cropped, dirt to the elbows.
+
+\cue{FIRST WOMAN}{\direction{not looking at him}Gardener. Did you move him?}
+
+\cue{MAN}{Wait. Listen to me.}
+
+He steps toward them with his hand out. A jar breaks. They are running.
+
+\cue{MAN}{Mary.}
+
+She does not stop. Perhaps she did not hear.
+
+\slug{FLASHBACK. INT. UPPER ROOM - THE NIGHT BEFORE}
+A razor and a bowl of water. Hair on the floor.
+
+NAIM, bearded, holds the lamp while the TEACHER shaves. With each stroke the face becomes harder to place.
+
+\cue{NAIM}{They've never seen you. They've seen the robe.}
+
+\cue{TEACHER}{They'll kill whoever is in it.}
+
+\cue{NAIM}{Yes.}
+
+A long silence. The teacher wipes the blade.
+
+\cue{TEACHER}{Your daughter.}
+
+\cue{NAIM}{Is asleep.}
+
+He holds out his hand for the robe.
+\end{scene}
+
+\section{Naim's Daughter}
+The substitution does not end when the fugitive survives it. Naim agreed to die; his daughter agreed to nothing. The story that reaches her speaks of a teacher who returned and of followers who got away, and it has no place for a father who did neither. The teacher accepted an arrangement that left her in this position, and what he does afterward has to answer to that.
+
+\begin{scene}
+\slug{EXT. VILLAGE WELL - DAY. WEEKS LATER.}
+NAIM'S DAUGHTER waits with a jar. She keeps the road in view.
+
+Two WOMEN fill theirs.
+
+\cue{FIRST WOMAN}{Every one of them got away. Not a scratch.}
+
+\cue{SECOND WOMAN}{And him walking about after. Think of their mothers.}
+
+\cue{FIRST WOMAN}{\direction{to the girl}Still watching for yours? He'll have run further than the rest.}
+
+The girl looks at the road.
+
+A few paces off, a MAN with a rough new beard has stopped with a bundle of wood.
+
+\cue{SECOND WOMAN}{You. You've heard him, haven't you? Is it true he's alive?}
+
+The man watches the girl. He does not answer.
+
+\slug{EXT. NAIM'S HOUSE - EVENING}
+The girl comes up the path with her jar. The wood is stacked by the door.
+
+The man sits on the ground beside it. She looks past him, up the road.
+
+\cue{DAUGHTER}{That's my father's place.}
+
+He gets up. He stands there, not knowing where to go.
+\end{scene}
+
+\open{what he tells her} (A) He cannot make himself say it, and comes back each evening with wood. (B) He tells her, and she does not believe that a man would choose this over coming home. (C) He leaves before she returns, and she never learns who stacked the wood.
+
+\section{Governing Question}
+How does a community turn partial observation into certainty about hidden causes, intentions and identities? The toothache ritual begins the inquiry with an account of creation spoken over a suffering body, and the later narrative carries it into accusation and identification. The viewer experiences an interpretation before learning the circumstances that complicate it. The mouth against the fig, the sound carried into the patient's room and the sheet left behind keep a concrete event visible while the certainty attached to it becomes questionable. A settled story also decides whose experience can no longer be heard, and at the end that is a child waiting by a road.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{etana} ``The Worm and the Toothache.'' \textit{ETANA}. \url{https://etana.org/node/567}.
+\bibitem{soas} ``Tooth Worm Incantation Read by George Heath-Whyte.'' \textit{SOAS, University of London}. \url{https://www.soas.ac.uk/baplar/recordings/tooth-worm-incantation-read-george-heath-whyte}.
+\bibitem{genesis} Genesis 4:1--16; 6:14--22; 7:1--3.
+\bibitem{joseph} Genesis 39:7--20.
+\bibitem{exodus} Exodus 16:13--21.
+\bibitem{samuel} 1 Samuel 24:1--22.
+\bibitem{kings} 2 Kings 2:8--18.
+\bibitem{matthew} Matthew 2:1--12.
+\bibitem{mark} Mark 4:3--20; 14:51--52, 66--72.
+\bibitem{women} Mark 16:1--8; John 20:11--18.
+\bibitem{john} John 19:23--24; 20:6--7.
+\bibitem{irenaeus} Irenaeus. \textit{Against Heresies}, Book 1.
+\bibitem{quran} The Qur'an, 2:57; 4:157.
+\bibitem{strugatsky} Arkady Strugatsky and Boris Strugatsky. \textit{Hard to Be a God}. 1964.
+\end{thebibliography}
+\end{document}

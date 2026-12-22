@@ -1,5 +1,13 @@
 # Playfloor
 
+[The Mantle](https://standardgalactic.github.io/playfloor/working/The-Mantle.pdf) — *Screenplay*
+
+* [Partial Sight and Settled Accounts](https://standardgalactic.github.io/playfloor/working/Partial-Sight-and-Settled-Accounts.pdf) — *Literary Analysis*
+
+* [The Seamless Robe](https://standardgalactic.github.io/playfloor/working/The_Seamless_Robe.pdf) — *Comic*
+
+* [How Partial Evidence Becomes Historical Certainty](https://standardgalactic.github.io/playfloor/working/the-mantle-oscilloscope.html) — *Audio Overview*
+
 [Distinguishability Geometry](https://github.com/standardgalactic/playfloor/blob/main/working/README.md)
 
 [The Admissibility Program](https://github.com/standardgalactic/playfloor/blob/main/coordinates/README.md)

@@ -1,5 +1,13 @@
 # Distinguishability Geometry
 
+[The Mantle](https://standardgalactic.github.io/playfloor/working/The-Mantle.pdf) — *Screenplay*
+
+* [Partial Sight and Settled Accounts](https://standardgalactic.github.io/playfloor/working/Partial-Sight-and-Settled-Accounts.pdf) — *Literary Analysis*
+
+* [The Seamless Robe](https://standardgalactic.github.io/playfloor/working/The_Seamless_Robe.pdf) — *Comic*
+
+* [How Partial Evidence Becomes Historical Certainty](https://standardgalactic.github.io/playfloor/working/the-mantle-oscilloscope.html) — *Audio Overview*
+
 [Activation Manifolds as Admissibility Fields](https://standardgalactic.github.io/playfloor/working/admissibility_fields.pdf)
 
 * [The Topography of Possiblity](https://standardgalactic.github.io/playfloor/working/The_Topography_of_Possibility.pdf)
